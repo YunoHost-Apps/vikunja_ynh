@@ -7,7 +7,7 @@ name = "Vikunja"
 description.en = "Self-hosted To-Do list application"
 description.fr = "Application de liste de tâches auto-hébergée"
 
-version = "2.8.0~ynh1"
+version = "2.9.1~ynh1"
 
 maintainers = []
 
@@ -54,12 +54,12 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        amd64.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.8.0/vikunja-v2.8.0-linux-amd64-full.zip"
-        amd64.sha256 = "0b6ba2934bd432eefaa4209b0f96d20b7f7cd7f7be0269dd79071979c4363423"
-        arm64.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.8.0/vikunja-v2.8.0-linux-arm64-full.zip"
-        arm64.sha256 = "8ef777d1bffaccc7fef2240f6edf93d63be0a49eb5a66b645cf89beff51f45d0"
-        armhf.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.8.0/vikunja-v2.8.0-linux-arm-7-full.zip"
-        armhf.sha256 = "06ac3f7892cdb05b1d0c220fff4d2c5556208ed808db44f2eded4a41180ade57"
+        amd64.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.9.1/vikunja-v2.9.1-linux-amd64-full.zip"
+        amd64.sha256 = "9c937b7dc63fcf2edecd1ca5ef95cfa70655580e98228205e16c17f9f4019186"
+        arm64.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.9.1/vikunja-v2.9.1-linux-arm64-full.zip"
+        arm64.sha256 = "de992579d02043d9500ea6b1b330fc2b2e63ee73646e683b2785e8bee25c7689"
+        armhf.url = "https://github.com/go-vikunja/vikunja/releases/download/v2.9.1/vikunja-v2.9.1-linux-arm-7-full.zip"
+        armhf.sha256 = "8cd2c642ae572b4007b2b71393200a8524f04b0fff03c7508fe7abc802237e4f"
         in_subdir = false
         format = "zip"
 
